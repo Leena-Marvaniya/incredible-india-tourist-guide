@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Incredible India - Tourist Guide</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  
+  <header>
+    <div class="logo-container">
+      <div class="logo-box">
+        <img src="images/logo.svg" alt="Incredible India Logo" class="logo">
+      </div>
+    </div>
+
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    
+    <div class="theme-toggle">
+      <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">
+        
+        <span class="toggle-slider"></span>
+      </button>
+    </div>
+  </header>
+
+  
+  <section id="intro-video">
+    <video autoplay muted loop>
+      <source src="videos/india.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="overlay">
+      <h1>Welcome to <span>Incredible India</span></h1>
+      <p>Discover the beauty, culture, and traditions of India like never before</p>
+      <a href="destinations.html" class="btn hero-btn">Explore Now</a>
+    </div>
+  </section>
+
+  <main>
+    <section class="intro">
+      <h2>Experience the Diversity of India</h2>
+      <p>From the majestic Himalayas to the serene beaches, discover the rich traditions, vibrant festivals, and breathtaking landscapes of India. Our country offers a unique blend of ancient heritage and modern innovation.</p>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>Natural Beauty</h3>
+          <p>Explore diverse landscapes from snow-capped mountains to tropical beaches</p>
+        </div>
+        <div class="feature-card">
+          <h3>Rich Heritage</h3>
+          <p>Discover ancient temples, monuments, and UNESCO World Heritage sites</p>
+        </div>
+        <div class="feature-card">
+          <h3>Delicious Cuisine</h3>
+          <p>Taste the flavors of diverse regional cuisines and spices</p>
+        </div>
+        <div class="feature-card">
+          <h3>Cultural Diversity</h3>
+          <p>Experience festivals, arts, and traditions from different states</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="culture-section">
+      <div class="container">
+        <h2 class="section-title text-center mb-5">Indian Culture & Traditions</h2>
+        
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <ul class="nav nav-tabs justify-content-center" id="cultureTabs" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="culture-tab" data-bs-toggle="tab" data-bs-target="#culture" type="button" role="tab">Culture</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="food-tab" data-bs-toggle="tab" data-bs-target="#food" type="button" role="tab">Food</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="festivals-tab" data-bs-toggle="tab" data-bs-target="#festivals" type="button" role="tab">Festivals</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="arts-tab" data-bs-toggle="tab" data-bs-target="#arts" type="button" role="tab">Arts</button>
+              </li>
+            </ul>
+
+            <div class="tab-content mt-4" id="cultureTabsContent">
+              
+            
+              <div class="tab-pane fade show active" id="culture" role="tabpanel">
+                <div class="row">
+                  <div class="col-md-6">
+                    <h3>Cultural Diversity</h3>
+                    <p>India is a land of diverse cultures, languages, and traditions. With 28 states and 8 union territories, each region has its unique cultural identity.</p>
+                    <ul>
+                      <li><strong>Languages:</strong> 22 official languages, hundreds of dialects</li>
+                      <li><strong>Religions:</strong> Hinduism, Islam, Christianity, Sikhism, Buddhism, Jainism</li>
+                      <li><strong>Traditions:</strong> Yoga, Ayurveda, meditation practices</li>
+                      <li><strong>Family Values:</strong> Strong family bonds and respect for elders</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="culture-image">
+                      <img src="images/Culture-of-Gujarat.jpg" alt="Indian Culture" class="img-fluid rounded">
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+          
+              <div class="tab-pane fade" id="food" role="tabpanel">
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="food-image">
+                      <img src="images/Culinary Delights.jpg" alt="Indian Food" class="img-fluid rounded">
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <h3>Culinary Delights</h3>
+                    <p>Indian cuisine is known for its sophisticated use of spices and herbs. Each region offers distinct flavors and cooking styles.</p>
+                    <ul>
+                      <li><strong>North Indian:</strong> Rich curries, tandoori dishes, naan bread</li>
+                      <li><strong>South Indian:</strong> Dosas, idlis, sambar with coconut flavors</li>
+                      <li><strong>Street Food:</strong> Chaat, pani puri, vada pav, samosas</li>
+                      <li><strong>Sweets:</strong> Gulab jamun, jalebi, rasgulla, barfi</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+            
+              <div class="tab-pane fade" id="festivals" role="tabpanel">
+                <div class="row">
+                  <div class="col-md-6">
+                    <h3>Vibrant Festivals</h3>
+                    <p>India celebrates numerous festivals throughout the year, reflecting its cultural and religious diversity.</p>
+                    <ul>
+                      <li><strong>Diwali:</strong> Festival of lights</li>
+                      <li><strong>Holi:</strong> Festival of colors</li>
+                      <li><strong>Eid:</strong> Celebrated by Muslims nationwide</li>
+                      <li><strong>Christmas:</strong> Celebrated with joy across India</li>
+                      <li><strong>Pongal/Makar Sankranti:</strong> Harvest festivals in different regions</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="festival-image">
+                      <img src="images/Vibrant Festivals.jpg" alt="Indian Festivals" class="img-fluid rounded">
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              
+              <div class="tab-pane fade" id="arts" role="tabpanel">
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="arts-image">
+                      <img src="images/Traditional Arts.jpg" alt="Indian Arts" class="img-fluid rounded">
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <h3>Traditional Arts</h3>
+                    <p>India has a rich heritage of traditional arts, crafts, and performing arts that have been preserved for centuries.</p>
+                    <ul>
+                      <li><strong>Classical Dance:</strong> Bharatanatyam, Kathak, Odissi, Kathakali</li>
+                      <li><strong>Music:</strong> Hindustani and Carnatic classical traditions</li>
+                      <li><strong>Handicrafts:</strong> Textiles, pottery, jewelry, wood carving</li>
+                      <li><strong>Architecture:</strong> Mughal, Dravidian, Indo-Islamic styles</li>
+                      <li><strong>Painting:</strong> Madhubani, Tanjore, Mughal miniatures</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+    <section class="gallery-section">
+      <h2 class="gallery-title">Explore India Through Images</h2>
+      <div class="gallery-grid" id="galleryGrid">
+        
+      </div>
+    </section>
+  </main>
+
+
+  <div class="modal" id="imageModal">
+    <div class="modal-container">
+      <span class="close-modal" id="closeModal">&times;</span>
+      <div class="image-counter" id="imageCounter">1 / 12</div>
+      <button class="modal-nav prev" id="prevBtn">&#10094;</button>
+      <button class="modal-nav next" id="nextBtn">&#10095;</button>
+      <div class="modal-image-container">
+        <img class="modal-content" id="modalImage">
+      </div>
+      <div class="modal-caption-container">
+        <div class="modal-caption" id="modalCaption"></div>
+        <div class="modal-description" id="modalDescription"></div>
+      </div>
+    </div>
+  </div>
+
+  
+  <footer class="bg-dark text-white text-center text-md-start mt-5 pt-4 pb-3">
+    <div class="container">
+      <div class="row">
+        
+        <div class="col-md-4 mb-3">
+          <h5 class="text-uppercase mb-3">Incredible India</h5>
+          <p>Explore the beauty, culture, and diversity of India. Your travel companion to discover hidden gems across the country.</p>
+        </div>
+
+      
+        <div class="col-md-4 mb-3">
+          <h5 class="text-uppercase mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+            <li><a href="destinations.html" class="text-white text-decoration-none">Destinations</a></li>
+            <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+            <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+
+      
+        <div class="col-md-4 mb-3">
+          <h5 class="text-uppercase mb-3">Contact Us</h5>
+          <p><i class="bi bi-geo-alt-fill"></i> New Delhi, India</p>
+          <p><i class="bi bi-envelope-fill"></i> info@incredibleindia.com</p>
+          <p><i class="bi bi-telephone-fill"></i> +91 98765 43210</p>
+
+          <div>
+            <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/theme-toggle.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
